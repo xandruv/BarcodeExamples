@@ -11,11 +11,26 @@
             "authentication": "UserPassword",
             "startupObjectId": 22,
             "startupObjectType": "Page",
-            "breakOnError": "All",
+            "breakOnError": "ExcludeTry",
             "launchBrowser": true,
             "enableLongRunningSqlStatements": true,
             "enableSqlInformationDebugger": true,
             "tenant": "default",
+            "usePublicURLFromServer": true
+        },
+             {
+            "name": "CDX",            
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",            
+            "tenant": "40fe292e-b65d-4926-8d29-4c899b4a3e7c",
+            "environmentName": "Pruebas",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "ExcludeTry",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
             "usePublicURLFromServer": true
         }
     ]
