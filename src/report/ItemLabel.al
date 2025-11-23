@@ -2,7 +2,7 @@ report 50000 "Item Label"
 {
     UsageCategory = ReportsAndAnalysis;
     ApplicationArea = All;
-    Caption = 'Item GTIN Label', Comment = 'ESP = "Etiqueta GTIN producto"';
+    Caption = 'Item GTIN Label', Comment = 'ESP="Etiqueta GTIN producto"';
     WordMergeDataItem = Items;
     DefaultRenderingLayout = Word;
     dataset
@@ -11,7 +11,7 @@ report 50000 "Item Label"
         {
             DataItemTableView = sorting("No.");
             RequestFilterFields = "No.";
-            RequestFilterHeading = 'Items', Comment = 'ESP = "Productos"';
+            RequestFilterHeading = 'Items', Comment = 'ESP="Productos"';
 
             // Column that provides the data string for the barcode
             column(No_; "No.")
@@ -79,6 +79,11 @@ report 50000 "Item Label"
         {
             Type = Word;
             LayoutFile = './src/layout/ItemGTINLabel.docx';
+        }
+        layout(rdlc)
+        {
+            Type = RDLC;
+            LayoutFile = './src/layout/ItemGTINLabel.rdl';
         }
     }
 

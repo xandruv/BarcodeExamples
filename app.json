@@ -1,23 +1,24 @@
 {
-  "id": "90707cd0-5ec3-4692-a7c5-aa8f2b415c9d",
-  "name": "Plantilla",
-  "publisher": "Default Publisher",
+  "id": "376bc3e5-286f-414c-aeb1-23225ae2d970",
+  "name": "BarcodeExamples",
+  "publisher": "Xandruv",
   "version": "1.0.0.0",
   "brief": "",
   "description": "",
   "privacyStatement": "",
+  "supportedLocales": ["es-ES"],
   "EULA": "",
   "help": "",
-  "url": "",
+  "url": "https://www.linkedin.com/in/ahuertav/",
   "logo": "",
   "dependencies": [],
   "screenshots": [],
   "platform": "1.0.0.0",
-  "application": "21.0.0.0",
+  "application": "27.0.0.0",
   "idRanges": [
     {
       "from": 50000,
-      "to": 50200
+      "to": 50010
     }
   ],
   "resourceExposurePolicy": {
@@ -25,8 +26,9 @@
     "allowDownloadingSource": true,
     "includeSourceInSymbolFile": true
   },
-  "runtime": "10.0",
+  "runtime": "16.0",
   "features": [
-    "NoImplicitWith"
+    "NoImplicitWith",
+    "TranslationFile"
   ]
 }
